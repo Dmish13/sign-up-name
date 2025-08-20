@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Nata+Sans:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caudex:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+body{
+    margin: 0;
+}
+
+.sign-up{
+    display: flex;
+    flex-direction: row;
+}
+.header{
+    margin-left: 40px;
+}
+h2{
+    font-family: Arial;
+    font-size: 20px;
+    width: 610px;
+    font-weight: 600;
+}
+.form-container{
+    padding: 75px 0;
+}
+form{
+    display: flex;
+    flex-direction: column;
+}
+label{
+    font-family: 'Nata Sans';
+    font-size: 10px;
+}
+input{
+    width:200px;
+    margin-bottom: 25px;
+    border: 1px solid #e5e7eb;
+    border-radius: 3px;
+    padding: 5px;
+}
+input[type = 'password']:invalid{
+    border: 1px solid red;
+}
+input:focus{
+    border-color: rgb(61, 61, 255);
+    box-shadow: 0 0 4px 0 rgb(61, 61, 255);
+    outline: none;
+}
+table{
+    margin-left: -60px;
+}
+form{
+    box-shadow: 0 0 10px 0 #7a7b7e;
+    padding: 0 100px;
+    padding-right: 200px;
+    margin-left: 0;
+    margin-right: 0;
+    margin-bottom: 25px;
+}
+#form-header{
+    font-family: 'Arial';
+    margin-left: -60px;
+
+}
+button{
+    margin-left: 40px;
+    padding: 10px 35px;
+    border-radius: 5px;
+    color: white;
+    background-color: #596d48;
+    border: none;
+    font-weight: bold;
+    margin-bottom: 10px;
+
+}
+#login{
+    margin-left: 40px;
+    font-family: 'Arial';
+}
+#login a{
+    text-decoration: none;
+    color: #596d48;
+    font-weight: bold;
+}
+.caption{
+    color: white;
+
+}
+.img-container{
+    background-image: url('background.jpg');
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+}
+.overlay{
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    height: 10%;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 40px;
+    font-family: 'Caudex';
+    translate: 0 150px;
+}
+.caption{
+    color: white;
+    text-align: center;
+    translate: 0 600px;
+    width: 400px;
+}
+.caption a{
+    color: white
+}
